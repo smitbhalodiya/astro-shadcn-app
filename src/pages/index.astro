@@ -4,6 +4,7 @@ import "../styles/global.css";
 import AstroButton from "../components/Button.astro";
 import { Button } from "@/components/ui/button";
 import DialogExample from "../components/DialogExample";
+import WelcomeCard from "@/components/WelcomeCard";
 
 // Full Astro Component Syntax:
 // https://docs.astro.build/basics/astro-components/
@@ -21,13 +22,14 @@ import DialogExample from "../components/DialogExample";
 
   <body>
     <div class="grid place-items-center h-screen content-center">
-      <div class="flex gap-2">
+      <WelcomeCard client:load />
+      <div class="flex gap-2 mt-4">
         <AstroButton>Tailwind Button in Astro!</AstroButton>
         <Button size="lg" client:load>shadcn/ui button</Button>
       </div>
-      <a href="/markdown-page" class="p-4 underline"
-        >Markdown is also supported...</a
-      >
+      <a href="https://shadcnstudio.com/components" class="p-4 underline">
+        Explore shadcn/studio Components
+      </a>
       <DialogExample client:load />
     </div>
   </body>
