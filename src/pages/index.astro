@@ -1,10 +1,10 @@
 ---
 import "../styles/global.css";
-// Component Imports
-import HeroSectionPage from "@/components/sections/hero";
-
-// Full Astro Component Syntax:
-// https://docs.astro.build/basics/astro-components/
+import Hero from "@/components/sections/hero";
+import Features from "@/components/sections/features";
+import Pricing from "@/components/sections/pricing";
+import Testimonials from "@/components/sections/testimonials";
+import FooterPage from "@/components/sections/footer";
 ---
 
 <html lang="en">
@@ -14,10 +14,13 @@ import HeroSectionPage from "@/components/sections/hero";
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="generator" content={Astro.generator} />
-    <title>Astro + shadcnUI</title>
+    <title>Astro Landing Page</title>
   </head>
-
   <body>
-    <HeroSectionPage client:load />
+    <Hero client:load />
+    <Features client:load />
+    <Pricing client:load />
+    <Testimonials client:load />
+    <FooterPage client:load />
   </body>
 </html>
