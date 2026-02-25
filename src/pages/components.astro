@@ -1,0 +1,36 @@
+---
+import "../styles/global.css";
+// Component Imports
+import AstroButton from "../components/Button.astro";
+import { Button } from "@/components/ui/button";
+import DialogExample from "../components/DialogExample";
+import WelcomeCard from "@/components/WelcomeCard";
+
+// Full Astro Component Syntax:
+// https://docs.astro.build/basics/astro-components/
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="generator" content={Astro.generator} />
+    <title>Astro + shadcnUI Components</title>
+  </head>
+
+  <body>
+    <div class="grid place-items-center h-screen content-center">
+      <WelcomeCard client:load />
+      <div class="flex gap-2 mt-4">
+        <AstroButton>Tailwind Button in Astro!</AstroButton>
+        <Button size="lg" client:load>shadcn/ui button</Button>
+      </div>
+      <a href="https://shadcnstudio.com/components" class="p-4 underline">
+        Explore shadcn/studio Components
+      </a>
+      <DialogExample client:load />
+    </div>
+  </body>
+</html>

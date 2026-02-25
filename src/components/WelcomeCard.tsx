@@ -26,7 +26,7 @@ export default function WelcomeCard() {
       </CardContent>
       <CardFooter className="flex gap-2">
         <Button asChild>
-          <a href="/dashboard-shell">Open Dashboard Shell</a>
+          <a href="/">Go Home</a>
         </Button>
         <Button variant="outline" asChild>
           <a href="/dashboard">Open Dashboard</a>
